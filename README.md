@@ -43,7 +43,8 @@ An interactive **HR Analytics Dashboard** built using Power BI to analyze employ
 To transform employee data into meaningful visual insights that help understand workforce distribution, hiring patterns, work locations, and employee diversity.
 
 ## 🖥️ Dashboard Preview
-_Add your HR Analytics Dashboard screenshot here._
+<img width="1280" height="720" alt="Dashboard_Screenshot png" src="https://github.com/user-attachments/assets/919112f8-807f-49ba-81d1-4a5a59dcc3fe" />
+
 
 ## 👩‍💻 Presented By
 **B. Aswini**
