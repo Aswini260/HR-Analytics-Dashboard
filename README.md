@@ -1,27 +1,49 @@
-# HR-Analytics-DashboardHR Analytics Dashboard 📊
-Project Overview
-An interactive HR Analytics Dashboard built using Power BI to analyze employee demographics, hiring trends, workforce distribution, and diversity metrics.
+# 📊 HR Analytics Dashboard – Power BI
 
-Tools Used
-Power BI (Dashboard & Visualizations)
-MySQL (Data Source)
-Microsoft Excel (Dataset)
-Dataset
-Total Records: 22,214 employees
-Key Columns: Employee ID, Age, Gender, Race, Department, Job Title, Location, Hire Date, State
-Dashboard Features
-KPI Cards: Total Employees, Average Age, Remote % and HQ %
-Line Chart: Hiring Rate by Year
-Donut Chart: Gender Distribution
-Bar Charts: Employees by Department, State, and Race
-Key Insights
-Highest hiring was in 2018 with 1,147 new hires
-75.25% employees work from HQ, 24.75% work remotely
-Engineering is the largest department
-Ohio has the highest employee concentration
-Male employees represent 50.81% of the workforce
-Dashboard Preview
-HR Analytics Dashboard
+## 📌 Project Overview
+An interactive **HR Analytics Dashboard** built using Power BI to analyze employee demographics, hiring trends, workforce distribution, and diversity metrics. The dashboard provides meaningful insights into workforce composition and organizational hiring patterns.
 
-Presented By
-B Aswini
+## 🛠️ Tools & Technologies
+- **Power BI** – Dashboard development and data visualization
+- **MySQL** – Data source and database management
+- **Microsoft Excel** – Dataset management and preparation
+
+## 📂 Dataset Details
+- **Total Records:** 22,214 employees
+- **Key Columns:**
+  - Employee ID
+  - Age
+  - Gender
+  - Race
+  - Department
+  - Job Title
+  - Location
+  - Hire Date
+  - State
+
+## 📈 Dashboard Features
+
+- **KPI Cards:** Total Employees, Average Age, Remote %, and HQ %
+- **Line Chart:** Hiring trends by year
+- **Donut Chart:** Gender distribution
+- **Bar Charts:**
+  - Employee distribution by department
+  - Employee distribution by state
+  - Employee distribution by race
+
+## 🔍 Key Insights
+
+1. **Hiring Trends:** The highest number of hires occurred in 2018, with 1,147 new employees.
+2. **Work Location:** 75.25% of employees work from headquarters (HQ), while 24.75% work remotely.
+3. **Department:** Engineering is the largest department in the organization.
+4. **Geographical Distribution:** Ohio has the highest employee concentration.
+5. **Gender Diversity:** Male employees represent 50.81% of the total workforce.
+
+## 🎯 Project Objective
+To transform employee data into meaningful visual insights that help understand workforce distribution, hiring patterns, work locations, and employee diversity.
+
+## 🖥️ Dashboard Preview
+_Add your HR Analytics Dashboard screenshot here._
+
+## 👩‍💻 Presented By
+**B. Aswini**
